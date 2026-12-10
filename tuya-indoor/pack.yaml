@@ -26,3 +26,5 @@ needs:
   - openapi.tuyaeu.com
 attribution: >-
   Readings from the owner's own Tuya / Smart Life devices through the Tuya Cloud API.
+# masked in /settings and the agent's settings tool, like the node's own tokens (node >= 0.93)
+secrets: [TUYA_ACCESS_ID, TUYA_ACCESS_SECRET]

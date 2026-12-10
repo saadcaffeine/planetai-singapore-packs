@@ -15,3 +15,5 @@ needs:
 attribution: >-
   Contains information from National Environment Agency and PUB datasets on data.gov.sg, accessed under the
   Singapore Open Data Licence.
+# masked in /settings and the agent's settings tool, like the node's own tokens (node >= 0.93)
+secrets: [NEA_API_KEY]

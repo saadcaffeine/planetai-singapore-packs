@@ -23,3 +23,5 @@ needs:
 attribution: >-
   Active fire data from NASA FIRMS (Fire Information for Resource Management System), part of NASA's Land, Atmosphere
   Near real-time Capability for EOS (LANCE), using VIIRS 375 m detections. Free to use with attribution.
+# masked in /settings and the agent's settings tool, like the node's own tokens (node >= 0.93)
+secrets: [FIRMS_MAP_KEY]
